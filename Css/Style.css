@@ -1,0 +1,74 @@
+.row img {
+    margin-left: 28%;
+}
+
+.royal img {
+    height: 80%;
+    width: 80%;
+    margin-top: 20px;
+
+}
+
+.row h3 {
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: 30%;
+    font-size: 50px;
+    font-weight: bolder;
+    margin-left: 40px;
+}
+
+.row p {
+    margin-left: 15%;
+}
+
+.container-fluid {
+    background-color: green;
+}
+
+
+
+.row button {
+    margin-left: 15%;
+    border-radius: 8px;
+    box-shadow: none;
+
+}
+
+.row button:hover {
+    border-color: greenyellow;
+}
+
+.container img {
+    margin-left: 2px;
+}
+
+.container p {
+    margin-left: 2px;
+}
+
+.col:hover {
+    box-shadow: 2px 2px 8px orangered;
+}
+
+.card {
+    border: none;
+}
+
+.nav-link {
+    color: white;
+}
+
+.icon-item {
+    display: flex;
+    align-items: center;
+}
+
+.active-page {
+    color: yellow;
+
+}
+
+.btn-contact:hover {
+    background-color: yellow;
+}
